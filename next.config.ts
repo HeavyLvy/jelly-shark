@@ -15,6 +15,7 @@ const nextConfig: NextConfig = {
   /* config options here */
   experimental: {
     agentFeedback: true,
+    agentUpgrade: "security",
   },
   // Self-contained server bundle (.next/standalone) for the container image.
   output: "standalone",
